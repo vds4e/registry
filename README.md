@@ -1,24 +1,23 @@
 # VDS4E Device Package Registry
 
-Central package index, catalog metadata, and automated verification pipeline for VDS4E virtual devices.
+Central catalog metadata for VDS4E virtual device packages.
 
-## 📦 Official GHCR Artifacts
+## Publication Status
 
-All verified device models are distributed via GitHub Container Registry (OCI Artifacts) under:
-`ghcr.io/vds4e/vds4e-<package-id>:<version>`
+Public OCI artifact distribution on GitHub Container Registry (`ghcr.io/vds4e/...`) is **planned and not yet published**.
 
-### Installing Packages
+All 11 official device models listed in [`catalog.json`](./catalog.json) currently ship bundled inside the core repository at [`vds4e/vds4e/device-models/examples`](https://github.com/vds4e/vds4e/tree/main/device-models/examples) and are loaded from local package directories.
 
-```bash
-vds-cli package install ghcr.io/vds4e/vds4e-<package-id>:<version>
-```
-
-### Searching Packages
+## Working with Local Packages
 
 ```bash
-vds-cli package list vds4e
+# List packages in a local workspace
+vds-cli device-package list
+
+# Validate a device package manifest
+vds-cli device-package validate device-models/examples/bosch-bme280
 ```
 
-## 📋 Catalog Index
+## Catalog Index
 
-The official index is located in [`catalog.json`](./catalog.json).
+The package catalog metadata is maintained in [`catalog.json`](./catalog.json).

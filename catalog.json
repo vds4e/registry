@@ -1,87 +1,130 @@
 {
   "version": "1.0.0",
   "organization": "vds4e",
-  "updated_at": "2026-11-24",
+  "publication_status": "local-bundled",
+  "source_repository": "https://github.com/vds4e/vds4e",
+  "updated_at": "2026-12-28",
   "packages": [
     {
       "id": "atmel-at24c128",
-      "name": null,
+      "name": "Atmel AT24C128",
       "version": "1.0.0",
-      "bus": "custom",
+      "bus": "i2c",
+      "driver": "at24c-eeprom",
+      "license": "LicenseRef-Datasheet-Derived",
       "description": "Datasheet-derived 128-Kbit two-wire serial EEPROM model.",
-      "image": "ghcr.io/vds4e/vds4e-atmel-at24c128:1.0.0"
+      "source_path": "device-models/examples/atmel-at24c128",
+      "status": "bundled"
     },
     {
       "id": "atmel-at24c256",
-      "name": null,
+      "name": "Atmel AT24C256",
       "version": "1.0.0",
-      "bus": "custom",
+      "bus": "i2c",
+      "driver": "at24c-eeprom",
+      "license": "LicenseRef-Datasheet-Derived",
       "description": "Datasheet-derived 256-Kbit two-wire serial EEPROM model.",
-      "image": "ghcr.io/vds4e/vds4e-atmel-at24c256:1.0.0"
+      "source_path": "device-models/examples/atmel-at24c256",
+      "status": "bundled"
+    },
+    {
+      "id": "bosch-bme280",
+      "name": "Bosch BME280",
+      "version": "0.1.0",
+      "bus": "i2c",
+      "driver": "generic-i2c-register",
+      "license": "LicenseRef-Datasheet-Derived",
+      "description": "Datasheet-derived BME280 I2C register model with a deterministic measurement fixture.",
+      "source_path": "device-models/examples/bosch-bme280",
+      "status": "bundled"
     },
     {
       "id": "ethernet-icmp-host",
-      "name": null,
+      "name": "Ethernet ICMP Host",
       "version": "0.1.0",
-      "bus": "custom",
+      "bus": "ethernet",
+      "driver": "generic-ethernet-host",
+      "license": "Apache-2.0",
       "description": "Virtual Ethernet endpoint supporting ARP and IPv4 ICMP Echo.",
-      "image": "ghcr.io/vds4e/vds4e-ethernet-icmp-host:0.1.0"
+      "source_path": "device-models/examples/ethernet-icmp-host",
+      "status": "bundled"
     },
     {
       "id": "generic-gpio-bank-32",
-      "name": null,
+      "name": "Generic 32-line GPIO Bank",
       "version": "1.0.0",
-      "bus": "custom",
+      "bus": "gpio",
+      "driver": "generic-gpio-bank",
+      "license": "Apache-2.0",
       "description": "Declarative GPIO bank for Linux gpio-sim and libgpiod development.",
-      "image": "ghcr.io/vds4e/vds4e-generic-gpio-bank-32:1.0.0"
+      "source_path": "device-models/examples/generic-gpio-bank",
+      "status": "bundled"
     },
     {
       "id": "generic-i2c-register",
-      "name": null,
+      "name": "Generic I2C Register Device",
       "version": "1.0.0",
-      "bus": "custom",
+      "bus": "i2c",
+      "driver": "generic-i2c-register",
+      "license": "Apache-2.0",
       "description": "Byte-register I2C target for i2c-tools and application testing.",
-      "image": "ghcr.io/vds4e/vds4e-generic-i2c-register:1.0.0"
+      "source_path": "device-models/examples/generic-i2c-register",
+      "status": "bundled"
     },
     {
       "id": "generic-spidev",
-      "name": null,
+      "name": "Generic SPI Device",
       "version": "1.0.0",
-      "bus": "custom",
-      "description": "General-purpose spidev endpoint with RX\u2013TX shortcuts for transport testing.",
-      "image": "ghcr.io/vds4e/vds4e-generic-spidev:1.0.0"
+      "bus": "spi",
+      "driver": "generic-spi-command",
+      "license": "Apache-2.0",
+      "description": "General-purpose spidev endpoint with RX–TX shortcuts for transport testing.",
+      "source_path": "device-models/examples/generic-spidev",
+      "status": "bundled"
     },
     {
       "id": "generic-uart-responder",
-      "name": null,
+      "name": "Generic UART Responder",
       "version": "1.0.0",
-      "bus": "custom",
-      "description": "",
-      "image": "ghcr.io/vds4e/vds4e-generic-uart-responder:1.0.0"
+      "bus": "uart",
+      "driver": "generic-uart-responder",
+      "license": "Apache-2.0",
+      "description": "Declarative UART serial responder over kernel PTY for termios and application testing.",
+      "source_path": "device-models/examples/generic-uart-responder",
+      "status": "bundled"
     },
     {
       "id": "i2c-sensor-drdy",
-      "name": null,
+      "name": "I2C Sensor with DRDY Output",
       "version": "1.0.0",
-      "bus": "custom",
+      "bus": "i2c",
+      "driver": "generic-i2c-register",
+      "license": "Apache-2.0",
       "description": "Example generic I2C register sensor that publishes a data-ready signal for board topology wiring.",
-      "image": "ghcr.io/vds4e/vds4e-i2c-sensor-drdy:1.0.0"
+      "source_path": "device-models/examples/i2c-sensor-drdy",
+      "status": "bundled"
     },
     {
       "id": "micron-mt25ql256aba8esf-0sit",
-      "name": null,
+      "name": "Micron MT25QL256ABA8ESF-0SIT",
       "version": "0.1.0",
-      "bus": "custom",
+      "bus": "spi",
+      "driver": "generic-spi-command",
+      "license": "LicenseRef-Datasheet-Derived",
       "description": "Datasheet-derived MT25QL256ABA SPI NOR simulation profile.",
-      "image": "ghcr.io/vds4e/vds4e-micron-mt25ql256aba8esf-0sit:0.1.0"
+      "source_path": "device-models/examples/micron-mt25ql256aba8esf-0sit",
+      "status": "bundled"
     },
     {
       "id": "spi-sensor-drdy",
-      "name": null,
+      "name": "SPI Sensor with DRDY Output",
       "version": "1.0.0",
-      "bus": "custom",
+      "bus": "spi",
+      "driver": "generic-spi-command",
+      "license": "Apache-2.0",
       "description": "Example SPI sensor that publishes a data-ready signal for board topology wiring.",
-      "image": "ghcr.io/vds4e/vds4e-spi-sensor-drdy:1.0.0"
+      "source_path": "device-models/examples/spi-sensor-drdy",
+      "status": "bundled"
     }
   ]
 }
