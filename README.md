@@ -2,22 +2,17 @@
 
 Central catalog metadata for VDS4E virtual device packages.
 
-## Publication Status
+## Find a bundled model
 
-Public OCI artifact distribution on GitHub Container Registry (`ghcr.io/vds4e/...`) is **planned and not yet published**.
+The [catalog](catalog.json) records model IDs, buses, drivers and versions. Its entries describe bundled packages. No package is publicly available on GHCR yet.
 
-All 11 official device models listed in [`catalog.json`](./catalog.json) currently ship bundled inside the core repository at [`vds4e/vds4e/device-models/examples`](https://github.com/vds4e/vds4e/tree/main/device-models/examples) and are loaded from local package directories.
-
-## Working with Local Packages
+Run these commands from the root of a [VDS4E source checkout](https://github.com/vds4e/vds4e) with the CLI installed.
 
 ```bash
-# List packages in a local workspace
-vds-cli device-package list
-
-# Validate a device package manifest
+find device-models/examples -name device-package.yaml -print
 vds-cli device-package validate device-models/examples/bosch-bme280
 ```
 
-## Catalog Index
+## Query a registry
 
-The package catalog metadata is maintained in [`catalog.json`](./catalog.json).
+`vds-cli device-package list vds4e` asks the GitHub Packages API for published packages. It needs a GitHub token with `read:packages` (`GITHUB_TOKEN` or `--token`) and never lists local packages.
