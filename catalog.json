@@ -30,7 +30,7 @@
     {
       "id": "bosch-bme280",
       "name": "Bosch BME280",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "bus": "i2c",
       "driver": "generic-i2c-register",
       "license": "LicenseRef-Datasheet-Derived",
